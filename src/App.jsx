@@ -7,7 +7,7 @@ import Testimonials from './pages/Testimonials';
 import Contact from './pages/Contact';
 import Signup from './pages/Signup';
  import { ToastContainer } from 'react-toastify';
-import Footer from './components/footer';
+import Footer from './components/Footer';
 import Navbar from './components/Navbar';
 // import 'react-toastify/ReactToastify.css'
 
